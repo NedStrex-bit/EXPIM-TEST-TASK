@@ -33,8 +33,7 @@ SQLite files and tests are excluded from deployment uploads. Initialization
 refuses to modify a nonempty database; do not rerun it as an update procedure.
 Deploy code changes with `vercel deploy --prod --scope mskazakevich`.
 
-All visitors share the demo database. Company use requires authentication and
-access controls described in `operations.md`.
+All visitors share the demo database. Company use requires authentication and access controls.
 
 ## Global agent setup
 
